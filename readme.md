@@ -11,14 +11,13 @@ Accessibility — Make desktop computing more approachable across a wide range o
 Flexibility — Build an adaptable operating system that can evolve with user needs.
 
 2. System Requirements
-
 ZyxOS is designed with modest hardware requirements in mind.
 RAM required: Approximately 1.5–2 GB minimum
 
 Actual requirements may vary depending on versions, hardware, configuration and installed components.
 
 3. Downloads
-Check this repository's Releases section for available downloads.
+Releases come in zip file, with the required file to initialize the OS and the instructions files inside. Download and unzip, read instructions, follow to activate.
 
 About ZYPRUX Interactive
 ZyxOS is developed under ZYPRUX Interactive, an independent technology and digital product studio.
